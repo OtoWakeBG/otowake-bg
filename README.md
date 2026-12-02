@@ -1,7 +1,7 @@
 # OtoWake BG
 
-A free practice app for people who play bluegrass (Mac and Windows, 0.1.0 beta).
-ブルーグラスを演奏する人のための、無料の練習アプリです（Mac・Windows、0.1.0 ベータ版）。
+A free practice app for people who play bluegrass (Mac and Windows, 0.2.0 beta).
+ブルーグラスを演奏する人のための、無料の練習アプリです（Mac・Windows、0.2.0 ベータ版）。
 
 - **English**: [Download and install](en/README.md) · [Release Notes](en/release-notes.md) · [User guide (Mac)](en/manual-mac.md) · [User guide (Windows)](en/manual-windows.md)
 - **日本語**：[ダウンロードとインストール](ja/README.md) ・ [リリースノート](ja/release-notes.md) ・ [使い方（Mac）](ja/manual-mac.md) ・ [使い方（Windows）](ja/manual-windows.md)

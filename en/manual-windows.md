@@ -121,6 +121,18 @@ Every part carries a little of the others. With the vocals at 0%, a faint voice 
 
 ![The dobro part with its accuracy note](images/windows-en-05-dobro-note.png)
 
+### Chorus separation (experimental)
+
+Under "Part controls", "Chorus separation (experimental)" lets you choose the number of voices (2, 3, 4 or "Auto"). The singing is split by pitch and each voice gets a row of its own with a level. "None" puts it back.
+
+Voices can swap places, break off, or carry some of the instruments. It makes the processing heavier: when it cannot keep up, playback becomes buffered.
+
+### Save a WAV file per part
+
+When the source is a file, switch on "Save a WAV for each part" under "Separated parts ▾" before you play the song. One WAV file per part is written (44.1 kHz, stereo, 16 bit; about 40 MB per part for a 4-minute song), in the original key and before the level sliders.
+
+"Open save folder" opens the folder. Sound captured from the computer cannot be saved. Use the files only as the rights in the recording allow.
+
 ### Instruments while singing
 
 During singing, guitar and mandolin can slip into the vocal part and get quieter. In Settings, on the "Separation" tab, set "Instruments while singing" to "Give the vocals none" to keep more of the instruments. The cost is that part of the voice stays in the instrument parts. A change takes effect from the next processing block.
@@ -220,6 +232,18 @@ You cannot record during buffered playback, during a loop, or while the speed is
 ![The "Recording" tab](images/windows-en-10-record.png)
 
 When a file is open, "Add Recordings…" lays your takes over the song so the whole performance can be measured together.
+
+### Vocal range and a suggested key
+
+The "Vocal Range" tab measures how high the singing in the song goes (in the "Bluegrass" mode). Enter your own highest chest and falsetto notes in Settings, and the app compares them with the song and suggests a key. The numbers are guides. Only numbers are saved, never the sound.
+
+### Tuner (placing a banjo's bridge)
+
+"Tuner" on Home helps to place a banjo's bridge. Tune up, choose a string, then record the open string and its 12th fret: the app shows how far off they are and which way to move the bridge. Check strings 1 and 4.
+
+### Transfer scores and practice data
+
+"Transfer scores and practice data" on the "General" tab of Settings writes the tabs, practice ranges and measurements you choose into one file, to be read by OtoWake BG on another computer (Mac and Windows can exchange them). Audio, original pictures or PDFs, and models are not included.
 
 ## 8. Tablature
 

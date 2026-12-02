@@ -253,3 +253,21 @@ The separation model in OtoWake BG is trained from random initialisation (no pre
 - Live recordings by Mando Phil & Banjo Johnny Katt — <https://archive.org/details/mpbjrlliveatalchemy82282026gig>, <https://archive.org/details/mandobanjo442024>, <https://archive.org/details/mpabjrd8225> — CC0 1.0
 - 78 rpm records of 1910–1925 in the public domain, from the Internet Archive — <https://archive.org/>
 - Recordings shared under CC0 by many contributors on Freesound and the Internet Archive
+
+## モデルの構造 / Network structures
+
+モデルの構造に、次の公開された実装を使っています。重みは、上の素材で一から学習したものです。
+
+The models use the network structures of these published implementations. Their weights are our own, trained from random initialisation on the material above.
+
+- SCNet — <https://github.com/starrytong/SCNet> — MIT License, Copyright (c) 2024 starrytong
+- Demucs — <https://github.com/adefossez/demucs> — MIT License, Copyright (c) Meta Platforms, Inc. and affiliates.
+- multif0-estimation-polyvocals — <https://github.com/helenacuesta/multif0-estimation-polyvocals> — MIT License, Copyright (c) 2020 Helena Cuesta
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.

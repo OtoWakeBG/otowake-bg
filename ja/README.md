@@ -2,18 +2,18 @@
 
 [English](../en/README.md)
 
-**いまの版は 0.1.0（ベータ版）です。** 機能を絞った最初の版で、正式版の前に、使ってみた感想や不具合を集めるためのものです。動きや画面は、これから変わることがあります。
+**いまの版は 0.2.0（ベータ版）です。** 機能を絞った版で、正式版の前に、使ってみた感想や不具合を集めるためのものです。動きや画面は、これから変わることがあります。
 
 OtoWake BG は、ブルーグラスを演奏する人のための、無料の練習アプリです。いま鳴っている曲を、ボーカル、バンジョー、マンドリン、フィドル、ドブロ、ギター、ベースなどのパートに分けて鳴らし直します。弾きたいパートを小さくすれば、その録音があなたの伴奏になります。
 
-できることと、使う前に知っておいてほしいことは、[リリースノート](release-notes.md)にあります。使い方は、[Mac 版の手引き](manual-mac.md)と[Windows 版の手引き](manual-windows.md)にあります（どちらもアプリの「ヘルプ」からも開けます）。
+できることと、使う前に知っておいてほしいことは、[リリースノート](release-notes.md)にあります。0.1.0 から変わったこと（新しい分離モデル、コーラス分離、パートごとの WAV の保存、音域、チューナー、情報の移行）も、リリースノートの最初にまとめました。0.1.0 を使っている方は、そのまま上からインストールできます（設定や保存したデータは残ります）。使い方は、[Mac 版の手引き](manual-mac.md)と[Windows 版の手引き](manual-windows.md)にあります（どちらもアプリの「ヘルプ」からも開けます）。
 
 ## ダウンロード
 
 | | ファイル | 大きさ | 動く環境 |
 |---|---|---|---|
-| Mac | [OtoWakeBG-0.1.0-mac.pkg](https://github.com/OtoWakeBG/otowake-bg/releases/download/v0.1.0/OtoWakeBG-0.1.0-mac.pkg) | 143 MB | Apple シリコンの Mac、macOS 14.2 以降 |
-| Windows | [OtoWakeBG-Setup-0.1.0-win-x64.exe](https://github.com/OtoWakeBG/otowake-bg/releases/download/v0.1.0/OtoWakeBG-Setup-0.1.0-win-x64.exe) | 187 MB | Windows 11（x64）。DirectX 12 対応の GPU を推奨 |
+| Mac | [OtoWakeBG-0.2.0-mac.pkg](https://github.com/OtoWakeBG/otowake-bg/releases/download/v0.2.0/OtoWakeBG-0.2.0-mac.pkg) | 269 MB | Apple シリコンの Mac、macOS 14.2 以降 |
+| Windows | [OtoWakeBG-Setup-0.2.0-win-x64.exe](https://github.com/OtoWakeBG/otowake-bg/releases/download/v0.2.0/OtoWakeBG-Setup-0.2.0-win-x64.exe) | 191 MB | Windows 11（x64）。DirectX 12 対応の GPU を推奨 |
 
 Intel の Mac、Windows 10、ARM の Windows では動きません。
 
@@ -29,10 +29,10 @@ Intel の Mac、Windows 10、ARM の Windows では動きません。
 
 ## Mac でのインストール
 
-1. `OtoWakeBG-0.1.0-mac.pkg` をダウンロードして、ダブルクリックします。
-2. 「“OtoWakeBG-0.1.0-mac.pkg”は開かれませんでした」と出たら、「完了」を押します（「ゴミ箱に入れる」は押さない）。
+1. `OtoWakeBG-0.2.0-mac.pkg` をダウンロードして、ダブルクリックします。
+2. 「“OtoWakeBG-0.2.0-mac.pkg”は開かれませんでした」と出たら、「完了」を押します（「ゴミ箱に入れる」は押さない）。
 3. アップルメニューの「システム設定」を開き、「プライバシーとセキュリティ」を選びます。
-4. 下のほうの「セキュリティ」に、「“OtoWakeBG-0.1.0-mac.pkg”は、Mac を保護するためにブロックされました」と出ています。その横の「このまま開く」を押します。
+4. 下のほうの「セキュリティ」に、「“OtoWakeBG-0.2.0-mac.pkg”は、Mac を保護するためにブロックされました」と出ています。その横の「このまま開く」を押します。
 5. もう一度確認が出たら「このまま開く」を押し、Mac のログインパスワード（または Touch ID）で許可します。
 6. インストーラーが開きます。「続ける」を押して進み、「インストール」を押します。
    - 「インストール先」で「自分専用にインストール」を選ぶと、管理者のパスワードなしで、ホームの「アプリケーション」フォルダに入ります。
@@ -44,7 +44,7 @@ macOS 14 では、手順 2〜5 の代わりに、`.pkg` を Control キーを押
 
 ## Windows でのインストール
 
-1. `OtoWakeBG-Setup-0.1.0-win-x64.exe` をダウンロードします。
+1. `OtoWakeBG-Setup-0.2.0-win-x64.exe` をダウンロードします。
    - Microsoft Edge で「一般的にダウンロードされていません」と出たら、その行の「…」から「保存」を選び、続けて出る画面で「詳細表示」→「保持する」を選びます。
 2. ダウンロードしたファイルをダブルクリックします。
 3. 「Windows によって PC が保護されました」と出たら、「詳細情報」を押し、出てきた「実行」を押します。
@@ -66,11 +66,11 @@ macOS 14 では、手順 2〜5 の代わりに、`.pkg` を Control キーを押
 
 | ファイル | SHA-256 |
 |---|---|
-| `OtoWakeBG-0.1.0-mac.pkg` | `264fb6b7ba328f8bac5325b76d21a9d9eadaabe98596788afaa05f7b2af8a65d` |
-| `OtoWakeBG-Setup-0.1.0-win-x64.exe` | `efbd9b48cb6dedb2e688709aafa872d38e02bf1679f0cc04166e24463c176d41` |
+| `OtoWakeBG-0.2.0-mac.pkg` | `145fa9826d68b31d6f94ae9b75b95a2b65d6ffcb8c4a6a7fc6cb534fcff733c0` |
+| `OtoWakeBG-Setup-0.2.0-win-x64.exe` | `c4a9bd19bd5fdcf3ee4d2d1cc406269cd1deef6fef41c8196f4cc0bb95dd0c42` |
 
 - Mac：「ターミナル」で、`shasum -a 256 ` と入力してから（最後に空白を 1 つ）、ダウンロードしたファイルをウィンドウにドラッグし、return キーを押します。
-- Windows：ダウンロードしたフォルダーで右クリックして「ターミナルで開く」を選び、`certutil -hashfile OtoWakeBG-Setup-0.1.0-win-x64.exe SHA256` と入力して Enter キーを押します。
+- Windows：ダウンロードしたフォルダーで右クリックして「ターミナルで開く」を選び、`certutil -hashfile OtoWakeBG-Setup-0.2.0-win-x64.exe SHA256` と入力して Enter キーを押します。
 
 ## アンインストール
 

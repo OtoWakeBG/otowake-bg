@@ -77,7 +77,7 @@ The captured sound is not saved.
 
 Switch "Enable separation" on at the top right of the player (⌃⌥⇧K does the same). Sound starts after a delay (see "About the delay" below).
 
-The player has three tabs: "Playback", "Record" and "Groove Check (experimental)". Beside the song title, a badge shows the method and the delay, for example "Real time (about 16 s behind)".
+The player has four tabs: "Playback", "Record", "Vocal Range" and "Groove Check (experimental)". Beside the song title, a badge shows the method and the delay, for example "Real time (about 16 s behind)".
 
 ### Use an audio file
 
@@ -117,7 +117,7 @@ When you open a file, the app separates the song twice and averages the results 
 
 In the "Volume" box on the "Playback" tab:
 
-1. "Separation mode" is "Bluegrass".
+1. "Separation mode" is "Bluegrass". Under "Separation Models" on the "Separation" tab of Settings you can choose "Standard" or "Light": choose "Light" when the sound breaks up or playback becomes buffered.
 2. "Part controls" lists the parts: vocals, banjo, mandolin, fiddle, dobro, guitar and bass. The rest (drums, piano and other) is not listed.
 3. Untick a part to silence it. Move the slider to change its level.
 4. "All On" and "All Off" switch everything at once.
@@ -141,6 +141,18 @@ Tick "Turn on the part of each solo" and, while a solo (break) found in the rang
 ![The part list with the dobro note under it](images/mac-en-07-dobro-note.png)
 
 Every part carries a little of the others. With the vocals at 0%, a faint voice can remain.
+
+### Chorus separation (experimental)
+
+Under "Part controls", "Chorus separation (experimental)" lets you choose the number of voices (2, 3, 4 or "Auto"). The singing is split by pitch and each voice gets a row of its own with a level. "None" puts it back.
+
+Voices can swap places, break off, or carry some of the instruments. It makes the processing heavier: when it cannot keep up, playback becomes buffered.
+
+### Save a WAV file per part
+
+When the source is a file, switch on "Save a WAV per part" under "Separated parts…" before you play the song. One WAV file per part is written (44.1 kHz, stereo, 16 bit; about 40 MB per part for a 4-minute song), in the original key and before the level sliders.
+
+"Show Folder" opens the folder. Sound captured from the computer cannot be saved. Use the files only as the rights in the recording allow.
 
 ### Practice mode
 
@@ -255,6 +267,18 @@ You cannot record during buffered playback, or while the speed is lowered. The f
 ![The "Record" tab: "● Record", "Microphone" and "I'm listening on headphones"](images/mac-en-12-record.png)
 
 When a file is open, "Layer Recordings…" on the "Playback" tab lays your takes over the song so the whole performance can be measured together.
+
+### Vocal range and a suggested key
+
+The "Vocal Range" tab measures how high the singing in the song goes (in the "Bluegrass" mode). Enter your own highest chest and falsetto notes in the table opened by "Open Song Records…", and the app compares them with the song and suggests a key. The numbers are guides. Only numbers are saved, never the sound.
+
+### Tuner (placing a banjo's bridge)
+
+"Tuner" on Home helps to place a banjo's bridge. Tune up, choose a string, then record the open string and its 12th fret: the app shows how far off they are and which way to move the bridge. Check strings 1 and 4.
+
+### Transfer scores and practice data
+
+"Transfer scores and practice data" under "General" in Settings writes the tabs, practice ranges and measurements you choose into one file, to be read by OtoWake BG on another computer (Mac and Windows can exchange them). Audio, original pictures or PDFs, and models are not included.
 
 ## 8. Tablature
 

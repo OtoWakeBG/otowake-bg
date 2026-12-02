@@ -2,7 +2,7 @@
 
 OtoWake BG (read "oh-toh-wah-keh bee-jee") is a practice app for bluegrass players. It takes the song that is playing and splits it into parts, so you can turn each one up or down: vocals, banjo, mandolin, fiddle, dobro, guitar, bass and more.
 
-This is the first limited release, for Mac and Windows: version 0.1.0, a **beta**. It has a reduced set of features and is free to use; how it works and looks may still change before the final version. These notes cover what is in this release, what you should know before you use it, and the credits. Step-by-step instructions are in the manuals: [Mac](manual-mac.md) and [Windows](manual-windows.md).
+This is a limited release, for Mac and Windows: version 0.2.0, a **beta**. What changed since 0.1.0 is under "[What is new in 0.2.0](#what-is-new-in-020)". It has a reduced set of features and is free to use; how it works and looks may still change before the final version. These notes cover what is in this release, what you should know before you use it, and the credits. Step-by-step instructions are in the manuals: [Mac](manual-mac.md) and [Windows](manual-windows.md).
 
 ## 1. What OtoWake BG is
 
@@ -23,12 +23,26 @@ You can change the volume of each part or switch it off. Switch off the part you
 
 The model is built for acoustic bluegrass line-ups: voice, banjo, mandolin, fiddle, dobro, guitar and bass.
 
+## What is new in 0.2.0
+
+- **New separation models.** On the Mac, "Standard" mixes the results of two models. In my measurements, vocals, bass, guitar and banjo came out cleaner than in 0.1.0 on most songs. It is heavier, so there is also a "Light" model for slower Macs. On Windows there is a new model, trained further from the one in 0.1.0. Guitar solos and the dobro have not improved much; with the Mac's "Standard", guitar solos can be worse than in 0.1.0 on some songs.
+- **Chorus separation (experimental).** Splits the singing into 2 to 4 voices.
+- **A WAV file per part.** While an audio file you opened plays, its parts can be saved as WAV files (only when you turn it on).
+- **Vocal range.** Measures how high the singing goes and, with your own highest notes, suggests a key.
+- **Tuner.** Helps to place a banjo's bridge.
+- **Transfer of scores and practice data.** Moves tabs, practice ranges and measurements to another computer by a file.
+- Fixes: how solo ranges are found, the speed of the tablature window, saving, and more.
+
 ## 2. What is in this release
 
 - **Separation into parts.** Works on sound playing on your computer and on audio files. Volume, mute and solo for each part.
 - **Speed and key.** Play slower without changing the pitch. Change the key in semitone steps, and give the vocals a key of their own if you like.
 - **Loops and ranges.** Repeat any passage and save it with a name. The app finds instrumental breaks and sung sections and lists them for you (both are drafts, and the sung sections in particular are rough).
 - **Practice tools.** "Hold the current sound" (stop the song and hold the sound that is playing, to find notes and chords by ear), a beat click, a level graph, practice mode (choose your instrument and set the part levels in one go), and practice songs.
+- **Chorus separation (experimental).** Splits the singing by pitch into 2 to 4 voices, with a level for each.
+- **A WAV file per part.** The parts of an audio file you opened can be saved. Sound captured from the computer cannot.
+- **Vocal range.** Measures how high the singing goes and suggests a key that suits you.
+- **Tuner and data transfer.** A helper for placing a banjo's bridge, and moving tabs, practice ranges and measurements by a file.
 - **Key, tempo (BPM) and chords.** Shown as estimates. You can correct them by hand.
 - **My recordings.** Record your singing or playing with the microphone and listen to it with the same song.
 - **Tablature.** View, edit, play, transpose and export. Photos and PDFs of tab can be read into a draft (support differs between the Mac and Windows editions; see the manuals).
@@ -87,9 +101,11 @@ Audio files with DRM (copy protection) cannot be opened, and protected sound may
 
 ### 4-4. What is saved and what is not
 
-- During normal playback the app does not save the song it captures, or the separated sound. Audio only passes through memory.
+- During normal playback the app does not save the song it captures, or the separated sound (unless you switch on the WAV files below). Audio only passes through memory.
 - When your computer cannot keep up, the app can store sound before playing it. That sound stays in memory only. It is thrown away when playback ends, when you switch separation off, or when you quit.
 - What the app does save:
+  - **A WAV file per part**, only when you switch on "Save a WAV per part" (Windows: "Save a WAV for each part") and play an audio file. They go into the Stems folder of the app's data. Whether you may use them depends on the rights in the recording.
+  - **Vocal range information.** The highest note of the singing per song and your own highest notes (numbers only).
   - **Your own recordings.** Only what your microphone picks up, never the song. To line a take up with the song later, it saves a set of features that cannot be turned back into sound.
   - **Tabs, saved ranges and loops, and settings.**
   - **Performance measurements**, only when "Save performance measurements" is on. These are numbers, not audio.
@@ -103,6 +119,7 @@ Audio files with DRM (copy protection) cannot be opened, and protected sound may
 Features marked "Experimental" are still being tried out.
 
 - **Groove Check.** Results depend on how well the song was separated. If separation goes badly, the numbers are not reliable either.
+- **Chorus separation.** Voices are split by their estimated pitch. They can swap places, break off, or carry some of the instruments. It needs the right number of voices, and it makes the processing heavier.
 - **AI transcription (MCP).**
   - The transcription is not done inside the app. The AI assistant you set up does it. The app alone does not transcribe.
   - What the app prepares for the assistant is numbers: beats, note names and note candidates. The app does not send audio on its own. However, the separated sound of the range you selected is kept on your computer, and your assistant can ask for it, up to 30 seconds at a time. What your AI service does with that sound is governed by its own terms. Check them before you use this.
@@ -142,6 +159,9 @@ The main third-party components used by the apps in this release are below. The 
 
 | Component | Licence | Used in |
 |---|---|---|
+| SCNet (the structure of a separation model; trained by us) | MIT | Mac |
+| Demucs (the structure of a separation model; trained by us) | MIT | Mac, Windows |
+| multif0-estimation-polyvocals (the structure of the chorus pitch model; trained by us) | MIT | Mac, Windows |
 | ONNX Runtime | MIT (the DirectML part is under Microsoft's own licence) | Windows |
 | NAudio | MIT | Windows |
 | SoundTouch.Net | LGPL-2.1 or later | Windows |
