@@ -146,6 +146,11 @@ Every part carries a little of the others. With the vocals at 0%, a faint voice 
 
 Under "Part controls", "Chorus separation (experimental)" lets you choose the number of voices (2, 3, 4 or "Auto"). The singing is split by pitch and each voice gets a row of its own with a level. "None" puts it back.
 
+Once you choose a number of voices, two more choices appear below it. Changing either starts the voice split afresh.
+
+- **"Voice order"**: with "By pitch", "Voice 1" is the highest voice. With "Follow lead (experimental)", the voice singing the melody goes on the first row, "Lead", and the others on "Harmony 1", "Harmony 2" and so on. The lead keeps its row when it moves above or below the harmonies, though it can still swap at times.
+- **"Voice that sings alone (two voices)"**: shown when the number of voices is 2 or "Auto". In a two-voice song, if the passages sung by one person land on the wrong row, choose whether that voice is the "Upper voice" or the "Lower voice". The choice is kept for each song. Leave it on "Auto" otherwise.
+
 Voices can swap places, break off, or carry some of the instruments. It makes the processing heavier: when it cannot keep up, playback becomes buffered.
 
 ### Save a WAV file per part
