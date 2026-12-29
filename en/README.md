@@ -2,18 +2,20 @@
 
 [日本語](../ja/README.md)
 
-**The current version is 0.2.0 (beta).** It is a version with a reduced set of features, released to gather feedback and bug reports before the final version. How it works and looks may still change.
+**The current version is 0.3.0 (beta).** It is a version with a reduced set of features, released to gather feedback and bug reports before the final version. How it works and looks may still change.
 
 OtoWake BG is a free practice app for people who play bluegrass. It takes the song that is playing and plays it again split into parts: vocals, banjo, mandolin, fiddle, dobro, guitar, bass and more. Turn down the part you want to play, and the recording becomes your backing band.
 
-What it can do, and what to know before you use it, is in the [Release Notes](release-notes.md). What changed since 0.1.0 (new separation models, chorus separation, a WAV file per part, vocal range, the tuner and data transfer) is at the top of the release notes. If you use 0.1.0, install over it: your settings and saved data stay. How to use it is in the [Mac guide](manual-mac.md) and the [Windows guide](manual-windows.md) (both also open from the app's Help).
+What it can do, and what to know before you use it, is in the [Release Notes](release-notes.md). What changed since 0.2.0 ("All genres", a new separation model, a solo button for each part, "Instruments in this song", practice tools for tablature and more) is at the top of the release notes. If you use an earlier version, install over it: your settings and saved data stay. How to use it is in the [Mac guide](manual-mac.md) and the [Windows guide](manual-windows.md) (both also open from the app's Help).
 
 ## Download
 
 | | File | Size | Runs on |
 |---|---|---|---|
-| Mac | [OtoWakeBG-0.2.0-mac.pkg](https://github.com/OtoWakeBG/otowake-bg/releases/download/v0.2.0/OtoWakeBG-0.2.0-mac.pkg) | 269 MB | A Mac with Apple silicon, macOS 14.2 or later |
-| Windows | [OtoWakeBG-Setup-0.2.0-win-x64.exe](https://github.com/OtoWakeBG/otowake-bg/releases/download/v0.2.0/OtoWakeBG-Setup-0.2.0-win-x64.exe) | 191 MB | Windows 11 (x64); a DirectX 12 GPU is recommended |
+| Mac | [OtoWakeBG-0.3.0-mac.pkg](https://github.com/OtoWakeBG/otowake-bg/releases/download/v0.3.0/OtoWakeBG-0.3.0-mac.pkg) | 171 MB | A Mac with Apple silicon, macOS 14.2 or later |
+| Windows | [OtoWakeBG-Setup-0.3.0-win-x64.exe](https://github.com/OtoWakeBG/otowake-bg/releases/download/v0.3.0/OtoWakeBG-Setup-0.3.0-win-x64.exe) | 342 MB | Windows 11 (x64); a DirectX 12 GPU is recommended |
+
+The model for "All genres" (about 390 MB) is not in the installers. The app downloads it when you first choose "All genres".
 
 It does not run on Intel Macs, Windows 10 or Windows on ARM.
 
@@ -29,10 +31,10 @@ The installer speaks English or Japanese, following your computer's language. Yo
 
 ## Install on a Mac
 
-1. Download `OtoWakeBG-0.2.0-mac.pkg` and double-click it.
-2. If you see “OtoWakeBG-0.2.0-mac.pkg” Not Opened, press "Done" (not "Move to Trash").
+1. Download `OtoWakeBG-0.3.0-mac.pkg` and double-click it.
+2. If you see “OtoWakeBG-0.3.0-mac.pkg” Not Opened, press "Done" (not "Move to Trash").
 3. Open System Settings from the Apple menu and choose "Privacy & Security".
-4. Under "Security" near the bottom, it says “OtoWakeBG-0.2.0-mac.pkg” was blocked to protect your Mac. Press "Open Anyway" next to it.
+4. Under "Security" near the bottom, it says “OtoWakeBG-0.3.0-mac.pkg” was blocked to protect your Mac. Press "Open Anyway" next to it.
 5. When asked again, press "Open Anyway" and confirm with your login password (or Touch ID).
 6. The installer opens. Go through it with "Continue", then press "Install".
    - Under "Destination", "Install for me only" puts the app in the Applications folder of your home folder, without an administrator password.
@@ -44,7 +46,7 @@ If the same warning appears when you open the app, press "Open Anyway" in the sa
 
 ## Install on Windows
 
-1. Download `OtoWakeBG-Setup-0.2.0-win-x64.exe`.
+1. Download `OtoWakeBG-Setup-0.3.0-win-x64.exe`.
    - If Microsoft Edge says it "isn't commonly downloaded", choose "Keep" from the "…" on that line, then "Show more" → "Keep anyway".
 2. Double-click the downloaded file.
 3. If you see "Windows protected your PC", press "More info", then "Run anyway".
@@ -66,11 +68,11 @@ You can check that the file you downloaded is the one we published. If the value
 
 | File | SHA-256 |
 |---|---|
-| `OtoWakeBG-0.2.0-mac.pkg` | `145fa9826d68b31d6f94ae9b75b95a2b65d6ffcb8c4a6a7fc6cb534fcff733c0` |
-| `OtoWakeBG-Setup-0.2.0-win-x64.exe` | `c4a9bd19bd5fdcf3ee4d2d1cc406269cd1deef6fef41c8196f4cc0bb95dd0c42` |
+| `OtoWakeBG-0.3.0-mac.pkg` | `7798851f919d5dc1e89600690dca06ab26a1bb12c03ac2291647be37048c9316` |
+| `OtoWakeBG-Setup-0.3.0-win-x64.exe` | `8881e3aeef54f717d74381e95e170a3da1dbc3e63943859290c28efa8544f789` |
 
 - Mac: in Terminal, type `shasum -a 256 ` (with one space at the end), drag the downloaded file onto the window, and press Return.
-- Windows: right-click in the download folder, choose "Open in Terminal", type `certutil -hashfile OtoWakeBG-Setup-0.2.0-win-x64.exe SHA256` and press Enter.
+- Windows: right-click in the download folder, choose "Open in Terminal", type `certutil -hashfile OtoWakeBG-Setup-0.3.0-win-x64.exe SHA256` and press Enter.
 
 ## Uninstall
 

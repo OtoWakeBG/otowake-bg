@@ -2,7 +2,7 @@
 
 OtoWake BG (read "oh-toh-wah-keh bee-jee") is a practice app for bluegrass players. It takes the song that is playing and splits it into parts, so you can turn each one up or down: vocals, banjo, mandolin, fiddle, dobro, guitar, bass and more.
 
-This is a limited release, for Mac and Windows: version 0.2.0, a **beta**. What changed since 0.1.0 is under "[What is new in 0.2.0](#what-is-new-in-020)". It has a reduced set of features and is free to use; how it works and looks may still change before the final version. These notes cover what is in this release, what you should know before you use it, and the credits. Step-by-step instructions are in the manuals: [Mac](manual-mac.md) and [Windows](manual-windows.md).
+This is a limited release, for Mac and Windows: version 0.3.0, a **beta**. What changed since 0.2.0 is under "[What is new in 0.3.0](#what-is-new-in-030)". It has a reduced set of features and is free to use; how it works and looks may still change before the final version. These notes cover what is in this release, what you should know before you use it, and the credits. Step-by-step instructions are in the manuals: [Mac](manual-mac.md) and [Windows](manual-windows.md).
 
 ## 1. What OtoWake BG is
 
@@ -21,17 +21,21 @@ You give it audio you are allowed to use: a file, or sound playing on your compu
 
 You can change the volume of each part or switch it off. Switch off the part you play, and the recording becomes your backing band.
 
-The model is built for acoustic bluegrass line-ups: voice, banjo, mandolin, fiddle, dobro, guitar and bass.
+The model is built for acoustic bluegrass line-ups: voice, banjo, mandolin, fiddle, dobro, guitar and bass. For other music, choose the separation mode "All genres".
 
-## What is new in 0.2.0
+## What is new in 0.3.0
 
-- **New separation models.** On the Mac, "Standard" mixes the results of two models. In my measurements, vocals, bass, guitar and banjo came out cleaner than in 0.1.0 on most songs. It is heavier, so there is also a "Light" model for slower Macs. On Windows there is a new model, trained further from the one in 0.1.0. Guitar solos and the dobro have not improved much; with the Mac's "Standard", guitar solos can be worse than in 0.1.0 on some songs.
-- **Chorus separation (experimental).** Splits the singing into 2 to 4 voices.
-- **A WAV file per part.** While an audio file you opened plays, its parts can be saved as WAV files (only when you turn it on).
-- **Vocal range.** Measures how high the singing goes and, with your own highest notes, suggests a key.
-- **Tuner.** Helps to place a banjo's bridge.
-- **Transfer of scores and practice data.** Moves tabs, practice ranges and measurements to another computer by a file.
-- Fixes: how solo ranges are found, the speed of the tablature window, saving, and more.
+- **All genres.** Songs other than bluegrass can now be separated by instrument too. A row appears for each instrument found in the song, in the order they are heard. The first time you choose it, its model (about 390 MB) is downloaded. It is heavy: on a Windows PC without a usable graphics card, processing can take longer than the song itself.
+- **New separation model.** The Mac's "Standard" is now a new model that is better at telling the dobro apart. In return, some of the guitar, mandolin and fiddle can end up in the dobro. For a song without a dobro, untick it under "Instruments in this song". On Windows you can choose the new "Standard" beside "Light" (the same model as in 0.2.0). "Standard" is heavier, so the Windows edition starts with "Light". We have not yet measured how fast "Standard" runs on a Windows graphics card; if the sound breaks up, go back to "Light".
+- **A solo button on every part.** The headphones button on a row plays that part alone. Press it again to go back.
+- **Instruments in this song.** Untick an instrument that does not play in the song, and the sound wrongly given to it goes back to the other parts. Remembered for each song.
+- **Practice tools for tablature.** A metronome that follows the beat, and a speed trainer that repeats the bars you choose and gets faster step by step. Drag to choose a range; page-turn pedals work too.
+- **MIDI export.** Write a tab to a MIDI file.
+- **Listening bookmarks.** Mark a spot while the song plays, and listen again from there later.
+- **Bring Out the Backing.** Makes the accompaniment behind a solo easier to hear.
+- **Solo ranges.** Solos are found more often in songs with singing and in bands recorded with one microphone, with fewer gaps between solos and singing. The ranges are still drafts.
+- **Separation uses the sound just before.** What was playing right before each stretch now helps to tell quiet parts apart.
+- Fixes: transcription, tab fingering, the position bars, and more.
 
 ## 2. What is in this release
 
@@ -80,7 +84,8 @@ The app estimates each part from the mixed sound with AI. Every part it gives yo
 - **Bass.** Low guitar notes and the voice can show up in the bass part.
 - **Banjo.** High guitar notes can land in the banjo part.
 - **Guitar.** Mandolin, fiddle and voice can leak into the guitar part.
-- **What it is built for.** Acoustic bluegrass line-ups. Songs with drums, piano or electric instruments, and music from other genres, are not handled well.
+- **What "Bluegrass" is built for.** Acoustic bluegrass line-ups. Songs with drums, piano or electric instruments, and music from other genres, are not handled well. Try "All genres" for those.
+- **All genres.** It finds the instruments in a song by itself. It can list an instrument that is not there, or take one instrument for a similar one. For bluegrass, "Bluegrass" is the better choice. There are no chords and no automatic range drafts in this mode.
 
 Results vary a lot from song to song and from recording to recording. Check by ear.
 
@@ -143,7 +148,14 @@ Separating in real time takes a reasonably capable computer.
 - **Camera.** Used only when you photograph tab. On the Mac it is a nearby iPhone camera (Continuity Camera); on Windows it is "Scan with camera" in the tab window. Only the photo is kept.
 - **Controlling Music and other players (Mac).** Used to read the song title and position, and to move a player back for loops. Asked for when needed.
 
-### 4-8. Using the numbers and transcriptions
+### 4-8. When the app uses the internet
+
+Separation runs on your computer, and the app never sends the sound of your songs anywhere on its own. It connects to the internet in these cases:
+
+- **Downloading the model for "All genres".** When you press "Download", the app fetches the file from the OtoWake BG release page on GitHub. Once that is finished, the mode works without the internet.
+- **Looking up the link of a song.** To find the link of a song playing in Apple Music or Spotify, the Windows edition sends its title and artist to Apple's search, or its link to Spotify. The Mac edition asks the service for the title when you enter an Apple Music or Spotify link for a practice song.
+
+### 4-9. Using the numbers and transcriptions
 
 - Check by ear before you put a measurement or a transcription into teaching material or hand it to others.
 
@@ -151,7 +163,9 @@ Separating in real time takes a reasonably capable computer.
 
 ### Material the separation model was trained on
 
-The separation model is trained only on material that may be used for it. Credits for works that require attribution (CC BY and similar) are collected in the [credit list](../credits.md).
+The separation models that come with the app ("Bluegrass" and the chorus separation) are trained only on material that may be used for it. Credits for works that require attribution (CC BY and similar) are collected in the [credit list](../credits.md).
+
+The model for "All genres" was trained by others and published under the MIT License. What recordings it was trained on has not been published.
 
 ### Third-party software
 
@@ -159,9 +173,10 @@ The main third-party components used by the apps in this release are below. The 
 
 | Component | Licence | Used in |
 |---|---|---|
-| SCNet (the structure of a separation model; trained by us) | MIT | Mac |
+| SCNet (the structure of a separation model; trained by us) | MIT | Mac, Windows |
 | Demucs (the structure of a separation model; trained by us) | MIT | Mac, Windows |
 | multif0-estimation-polyvocals (the structure of the chorus pitch model; trained by us) | MIT | Mac, Windows |
+| MVSep Mega 53 (the model for "All genres"; weights trained and published by ZFTurbo, converted by us) | MIT | Mac, Windows (downloaded on first use) |
 | ONNX Runtime | MIT (the DirectML part is under Microsoft's own licence) | Windows |
 | NAudio | MIT | Windows |
 | SoundTouch.Net | LGPL-2.1 or later | Windows |

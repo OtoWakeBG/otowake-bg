@@ -117,7 +117,7 @@ When you open a file, the app separates the song twice and averages the results 
 
 In the "Volume" box on the "Playback" tab:
 
-1. "Separation mode" is "Bluegrass". Under "Separation Models" on the "Separation" tab of Settings you can choose "Standard" or "Light": choose "Light" when the sound breaks up or playback becomes buffered.
+1. "Separation mode" is "Bluegrass" (for other music, see "Separate other music with 'All genres'" below). Under "Separation Models" on the "Separation" tab of Settings you can choose "Standard" or "Light": choose "Light" when the sound breaks up or playback becomes buffered.
 2. "Part controls" lists the parts: vocals, banjo, mandolin, fiddle, dobro, guitar and bass. The rest (drums, piano and other) is not listed.
 3. Untick a part to silence it. Move the slider to change its level.
 4. "All On" and "All Off" switch everything at once.
@@ -129,10 +129,12 @@ In the "Volume" box on the "Playback" tab:
 Ideas:
 
 - Untick the part you play, and use the recording as your backing band.
-- To hear one part alone, press "All Off", then tick that part.
+- To hear one part alone, press the headphones button on its row. Press it again to go back.
 - Turn up the instrument you want to learn, and check the phrase by ear.
 
 The two buttons at the right of each row adjust that part's tone (the first: octave up or down, and low, mid and high levels) and its feel (the second, ↔: earlier or later timing).
+
+Under "Instruments in this song" you can untick an instrument that does not play in the song. The sound wrongly given to it is shared among the other parts. The choice is remembered for each song; when you change it, the song is separated again from where it is.
 
 Tick "Turn on the part of each solo" and, while a solo (break) found in the ranges plays, its instrument is heard even if its part is off. When the solo ends, the part goes back to how you set it.
 
@@ -141,6 +143,21 @@ Tick "Turn on the part of each solo" and, while a solo (break) found in the rang
 ![The part list with the dobro note under it](images/mac-en-07-dobro-note.png)
 
 Every part carries a little of the others. With the vocals at 0%, a faint voice can remain.
+
+### Separate other music with "All genres"
+
+For songs other than bluegrass, choose "All genres" under "Separation mode". There are rows for vocals, drums and bass, and one for each instrument found in the song (piano, electric guitar, winds, strings and so on), in the order they are heard.
+
+The first time you choose it, the app offers to download its model (about 390 MB). Press "Download" and wait: the app switches to "All genres" when it is finished. The current separation keeps working during the download. If you cancel it or the connection drops, the next try continues from where it stopped. The download needs about 1.2 GB of free disk space.
+
+- It is heavier than "Bluegrass". When your Mac cannot keep up, the app switches to buffered playback by itself.
+- It can list an instrument that is not there, or take one instrument for a similar one.
+- There are no chords and no automatic range drafts.
+
+### Listening bookmarks and the backing
+
+- Press "Add Listening Bookmark" where something catches your ear. Listen again later from "Listening Bookmarks" on Home. For an audio file you can also use "Loop for Practice".
+- Turn on "Bring Out the Backing" to hear the accompaniment behind a solo more easily.
 
 ### Chorus separation (experimental)
 
@@ -275,7 +292,7 @@ When a file is open, "Layer Recordings…" on the "Playback" tab lays your takes
 
 ### Vocal range and a suggested key
 
-The "Vocal Range" tab measures how high the singing in the song goes (in the "Bluegrass" mode). Enter your own highest chest and falsetto notes in the table opened by "Open Song Records…", and the app compares them with the song and suggests a key. The numbers are guides. Only numbers are saved, never the sound.
+The "Vocal Range" tab measures how high the singing in the song goes (in the "Bluegrass" and "All genres" modes). Enter your own highest chest and falsetto notes in the table opened by "Open Song Records…", and the app compares them with the song and suggests a key. The numbers are guides. Only numbers are saved, never the sound.
 
 ### Tuner (placing a banjo's bridge)
 
@@ -311,6 +328,9 @@ To photograph a page with a nearby iPhone camera, choose "Take with iPhone…" f
 ### View and listen
 
 - "Play" plays the tab with instrument sounds. "Loop", "Speed" and "Backing" are there too.
+- "Metronome" clicks on every beat while the tab plays. "Count-in" counts one bar before it starts.
+- "Trainer" repeats the bars you choose and gets a little faster after a set number of rounds. You choose the starting speed, the target speed and the step.
+- Drag over the bars to choose the range to repeat. PageUp / PageDown (page-turn pedals) move by one line.
 - The fretboard button at the top right draws the fingering of the current bar. Click a string to hear that note.
 - Under "Source", "Link Recording…" ties the tab to an audio file or a song in Music. Then "Hear the Recording" lets you compare with the separated real sound.
 
@@ -327,7 +347,7 @@ To photograph a page with a nearby iPhone camera, choose "Take with iPhone…" f
 ### Transpose and export
 
 - "Transpose" saves a copy in another key as a separate tab.
-- Under "More" (the "…" button), "Export MusicXML…" and "Export Guitar Pro 5…" hand the tab to other software.
+- Under "More" (the "…" button), "Export MusicXML…" and "Export Guitar Pro 5…" hand the tab to other software. "Export as MIDI…" writes the pitches and lengths only (no strings or frets).
 
 ## 9. Experimental features
 

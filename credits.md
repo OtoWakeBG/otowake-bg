@@ -1,8 +1,12 @@
 # クレジット / Credits
 
-OtoWake BG の分離モデルは、利用が認められた素材で一から学習しています(既存の学習済みモデルの重みは使っていません)。その素材のうち、作者名の表示が条件になっているもの、またはお名前を挙げて感謝したいものを以下に挙げます。
+OtoWake BG に入っている分離モデル(「ブルーグラス」とコーラス分離)は、利用が認められた素材で一から学習しています(既存の学習済みモデルの重みは使っていません)。その素材のうち、作者名の表示が条件になっているもの、またはお名前を挙げて感謝したいものを以下に挙げます。
 
-The separation model in OtoWake BG is trained from random initialisation (no pretrained weights) on material that may be used for it. Below are the works whose licence asks for credit, and others we wish to thank by name.
+The separation models that come with OtoWake BG ("Bluegrass" and the chorus separation) are trained from random initialisation (no pretrained weights) on material that may be used for it. Below are the works whose licence asks for credit, and others we wish to thank by name.
+
+「オールジャンル」を初めて選んだときにダウンロードするモデルだけは別で、ほかの方が学習し、公開したモデルです(下の「オールジャンルのモデル」)。
+
+Only the model downloaded when "All genres" is first chosen is different: it was trained and published by others (see "The model for All genres" below).
 
 ## Freesound — CC BY 3.0 / CC BY 4.0
 
@@ -189,6 +193,14 @@ The separation model in OtoWake BG is trained from random initialisation (no pre
 
 - Banjo, mandolin, guitar, double bass and violin samples by the Philharmonia Orchestra — <https://philharmonia.co.uk/resources/sound-samples/> — CC BY-SA 3.0 (as published with the samples); the samples themselves are not redistributed.
 
+## TELEFUNKEN Elektroakustik のマルチトラック / TELEFUNKEN multitrack recordings
+
+合成した楽器の音色の調整(平均的な周波数特性など)と、モデルの選び方や組み合わせ方の調整に、TELEFUNKEN Elektroakustik が公開しているマルチトラック録音から測った数値を使いました。録音そのものは、学習にも配布物にも含まれていません。録音の著作権は、それぞれの演奏者と TELEFUNKEN Elektroakustik にあります。
+
+Figures measured from the multitrack recordings published by TELEFUNKEN Elektroakustik (such as average frequency responses) were used to shape the tone of the synthetic instruments and to choose and combine the models. The recordings themselves are neither in the training material nor in what we distribute. The recordings are copyright of their performers and TELEFUNKEN Elektroakustik.
+
+"All audio files have been engineered and recorded by TELEFUNKEN Elektroakustik and are presented for educational and demonstrational purposes only."
+
 ## 歌声のデータセット / Singing voice datasets
 
 - VocalSet: A Singing Voice Dataset — Julia Wilkins, Prem Seetharaman, Alison Wahl, Bryan Pardo (ISMIR 2018) — <https://zenodo.org/records/1442513> — CC BY 4.0
@@ -254,11 +266,19 @@ The separation model in OtoWake BG is trained from random initialisation (no pre
 - 78 rpm records of 1910–1925 in the public domain, from the Internet Archive — <https://archive.org/>
 - Recordings shared under CC0 by many contributors on Freesound and the Internet Archive
 
+## オールジャンルのモデル / The model for All genres
+
+「オールジャンル」のモデルは、Roman Solovyev(ZFTurbo)氏が MVSep / Music-Source-Separation-Training で公開した、53 の音を分けるモデル(MVSep Mega 53)の重みを、OtoWake BG 用に 27 の出力にまとめて変換したものです。重みは MIT License で使えると、作者が説明しています。学習に使われた音源の内訳は公開されていません。アプリには入れず、「オールジャンル」を初めて選んだときにダウンロードします。
+
+The model for "All genres" is the 53-stem model (MVSep Mega 53) that Roman Solovyev (ZFTurbo) published with Music-Source-Separation-Training, reduced to 27 outputs and converted for OtoWake BG. Its author states that the weights are under the MIT License. What recordings it was trained on has not been published. It does not come with the app; it is downloaded when "All genres" is first chosen.
+
+- Music-Source-Separation-Training — <https://github.com/ZFTurbo/Music-Source-Separation-Training> — MIT License, Copyright (c) 2024 Roman Solovyev (ZFTurbo) — <https://github.com/ZFTurbo/Music-Source-Separation-Training/issues/245>
+
 ## モデルの構造 / Network structures
 
-モデルの構造に、次の公開された実装を使っています。重みは、上の素材で一から学習したものです。
+アプリに入っているモデルの構造に、次の公開された実装を使っています。重みは、上の素材で一から学習したものです。
 
-The models use the network structures of these published implementations. Their weights are our own, trained from random initialisation on the material above.
+The models that come with the app use the network structures of these published implementations. Their weights are our own, trained from random initialisation on the material above.
 
 - SCNet — <https://github.com/starrytong/SCNet> — MIT License, Copyright (c) 2024 starrytong
 - Demucs — <https://github.com/adefossez/demucs> — MIT License, Copyright (c) Meta Platforms, Inc. and affiliates.

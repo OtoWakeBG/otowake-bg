@@ -98,7 +98,7 @@ When you open a file, the app separates the song twice and averages the results 
 
 ## 3. Change the volume of each part
 
-1. Check that "Separation" is set to "Bluegrass".
+1. Check that "Separation" is set to "Bluegrass" (for other music, see "Separate other music with 'All genres'" below). Settings has two models: "Light" (the one chosen at first) and "Standard", which is heavier and better at telling the dobro apart. If the sound breaks up with "Standard", go back to "Light".
 2. Open "Part controls". Each part has a check box and a volume slider.
 3. Untick a part to silence it. Move the slider to change its level.
 4. "All on" and "All off" switch everything at once.
@@ -106,7 +106,7 @@ When you open a file, the app separates the song twice and averages the results 
 Ideas:
 
 - Untick the part you play, and use the recording as your backing band.
-- To hear one part alone, press "All off", then tick that part.
+- To hear one part alone, press the headphones button on its row. Press it again to go back.
 - Turn up the instrument you want to learn, and check the phrase by ear.
 
 The ten parts are vocals, banjo, mandolin, fiddle, dobro, guitar, bass, drums, piano and other.
@@ -115,11 +115,28 @@ A change to a volume or to a part's on/off state usually takes one to two second
 
 ![Part controls: check boxes and volume sliders](images/windows-en-04-part-volumes.png)
 
+Under "Instruments in this song" you can untick an instrument that does not play in the song. The sound wrongly given to it is shared among the other parts. The choice is remembered for each song; when you change it, the song is separated again from where it is.
+
 **About the dobro.** Dobro separation is still low in accuracy. Other instruments can end up in the dobro part, and the dobro can end up in other parts.
 
 Every part carries a little of the others. With the vocals at 0%, a faint voice can remain.
 
 ![The dobro part with its accuracy note](images/windows-en-05-dobro-note.png)
+
+### Separate other music with "All genres"
+
+For songs other than bluegrass, choose "All genres" under "Separation". There are rows for vocals, drums and bass, and one for each instrument found in the song (piano, electric guitar, winds, strings and so on), in the order they are heard.
+
+The first time you choose it, the app offers to download its model (about 390 MB). Press "Download" and wait: the app switches to "All genres" when it is finished. The current separation keeps working during the download. If you cancel it or the connection drops, the next try continues from where it stopped. The download needs about 1.2 GB of free disk space.
+
+- It is heavier than "Bluegrass". On a PC without a usable graphics card, playback is buffered and the wait before the sound starts can be long. In our test without a graphics card (4 CPU cores), processing took about 4 times the length of the song: a wait of 8 to 9 minutes before a 3-minute song started.
+- It can list an instrument that is not there, or take one instrument for a similar one.
+- There are no chords and no automatic range drafts.
+
+### Listening bookmarks and the backing
+
+- Press "Add Listening Bookmark" where something catches your ear. Listen again later from "Listening Bookmarks" on Home. For an audio file you can also use "Loop for Practice".
+- Turn on "Bring Out the Backing" to hear the accompaniment behind a solo more easily.
 
 ### Chorus separation (experimental)
 
@@ -240,7 +257,7 @@ When a file is open, "Add Recordings…" lays your takes over the song so the wh
 
 ### Vocal range and a suggested key
 
-The "Vocal Range" tab measures how high the singing in the song goes (in the "Bluegrass" mode). Enter your own highest chest and falsetto notes in Settings, and the app compares them with the song and suggests a key. The numbers are guides. Only numbers are saved, never the sound.
+The "Vocal Range" tab measures how high the singing in the song goes (in the "Bluegrass" and "All genres" modes). Enter your own highest chest and falsetto notes in Settings, and the app compares them with the song and suggests a key. The numbers are guides. Only numbers are saved, never the sound.
 
 ### Tuner (placing a banjo's bridge)
 
@@ -276,6 +293,8 @@ For image and PDF files of tab, ask your AI assistant, as described under the ex
 ### View and listen
 
 - "Count-in (2 bars)", "Loop the bar range", "Speed", "Bass backing" and "Guitar backing" help you practise.
+- "Metronome" clicks on every beat while the tab plays.
+- "Trainer" repeats the bars you choose and gets a little faster after a set number of rounds. You choose the starting speed, the target speed and the step.
 - "Fretboard" draws the fingering of the current bar. Click a string to hear that note.
 - "Link Recording…" ties the tab to the original recording, and then "Play tab over the song" is available.
 
@@ -291,7 +310,7 @@ For image and PDF files of tab, ask your AI assistant, as described under the ex
 ### Transpose and export
 
 - "Transpose and save" keeps a copy in another key as a separate tab. "Keep fingering" is available.
-- "Save MusicXML…", "Save Guitar Pro 5…" and "Save Text…" hand the tab to other software.
+- "Save MusicXML…", "Save Guitar Pro 5…" and "Save Text…" hand the tab to other software. "Export as MIDI" writes the pitches and lengths only (no strings or frets).
 
 ## 9. Experimental features
 
@@ -354,7 +373,7 @@ Give your AI assistant the image or PDF file of the tab and ask it to read it. T
 
 **"AI processing is failing."** Press "Switch to CPU", or restart OtoWake BG.
 
-**One instrument cannot be heard.** Check that "Separation" is "Bluegrass", that the instrument's box is ticked, and that its slider is not at 0. Some sound can remain in the wrong part.
+**One instrument cannot be heard.** Check that "Separation" is "Bluegrass" or "All genres", that the instrument's box is ticked, and that its slider is not at 0. Some sound can remain in the wrong part.
 
 **Your take has the song in it.** The speakers are feeding the microphone. Use headphones, and check the microphone level before recording.
 
